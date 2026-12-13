@@ -234,11 +234,11 @@ th.sorted .arrow,.arrow{color:var(--accent); font-size:9px; margin-left:2px}
 /* detail */
 .detail{
   background:var(--panel); border:1px solid var(--accent); border-radius:var(--radius);
-  padding:10px 14px 12px; margin-bottom:10px; font-size:12.5px; line-height:1.5;
+  padding:10px 12px; margin-bottom:10px; font-size:12.5px; line-height:1.45;
 }
 .detail-head{
   display:flex; align-items:flex-start; justify-content:space-between; gap:14px;
-  border-bottom:1px solid var(--line); padding-bottom:7px; margin-bottom:9px;
+  border-bottom:1px solid var(--line); padding-bottom:5px; margin-bottom:6px;
 }
 .detail-head h2,.detail-head h3{margin:0; text-transform:none; letter-spacing:0; font-size:15px; color:var(--text)}
 .detail-head .sub,.detail .sub{font-size:11.5px; color:var(--muted); margin-top:2px}
@@ -248,36 +248,38 @@ th.sorted .arrow,.arrow{color:var(--accent); font-size:9px; margin-left:2px}
 }
 .closebtn:hover{color:var(--text); border-color:#3a4a61}
 .eq{
-  font-size:12px; line-height:1.55; color:var(--text); background:var(--panel2);
-  border:1px solid var(--line); border-radius:5px; padding:7px 10px; margin-bottom:9px;
+  font-size:12px; line-height:1.5; color:var(--text); background:var(--panel2);
+  border:1px solid var(--line); border-radius:5px; padding:8px 10px; margin-bottom:6px;
   word-break:break-word;
 }
 .eq b,.eq strong{color:var(--accent)}
-.dgrid{display:grid; grid-template-columns:1fr 1fr; gap:12px 18px}
-.dgrid>div{min-width:0}
-.detail h3{color:var(--accent); text-transform:uppercase; letter-spacing:.07em; font-size:11.5px; margin:10px 0 5px}
+.dgrid{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+.dgrid>*{min-width:0}
+.detail h3{color:var(--accent); text-transform:uppercase; letter-spacing:.07em; font-size:11.5px; margin:7px 0 4px}
 .detail h3:first-child{margin-top:0}
-.factors{list-style:none; margin:0; padding:0; font-size:12px; line-height:1.5}
-.factors li{padding:2px 0; border-bottom:1px solid #1e2836}
+.factors{list-style:none; margin:0; padding:0; font-size:12px; line-height:1.45}
+.factors li{margin:1px 0; padding:0; border-bottom:1px solid #1e2836}
 .factors li:last-child{border-bottom:0}
 .factors b,.factors strong{color:var(--text)}
-.dtable{width:100%; border-collapse:collapse; font-size:11.5px; margin:2px 0 6px}
+.dtable{width:100%; border-collapse:collapse; table-layout:fixed; font-size:11.5px; margin:2px 0 6px}
 .dtable th{
   text-align:left; font-size:10px; text-transform:uppercase; letter-spacing:.06em;
-  color:var(--muted); padding:3px 5px; border-bottom:1px solid var(--line);
+  color:var(--muted); padding:2px 5px; border-bottom:1px solid var(--line);
+  overflow-wrap:break-word;
 }
-.dtable td{padding:3px 5px; border-bottom:1px solid #1e2836; font-variant-numeric:tabular-nums}
+.dtable td{padding:2px 5px; border-bottom:1px solid #1e2836; font-variant-numeric:tabular-nums; overflow-wrap:break-word}
 .dtable td.num,.dtable th.num{text-align:right}
 .dtable tr:last-child td{border-bottom:0}
 table.selfbin tr.selfrow td,.dtable tr.selfrow td,.selfbin tr.hl td,.dtable tr.hl td{
   background:#2a2113; color:var(--text); font-weight:600;
 }
+.dtable tr.selfbin td{background:rgba(232,163,61,.16)}
 .oddsnote{font-size:11.5px; line-height:1.5; color:var(--muted); margin-top:5px}
 .oddsnote b,.oddsnote strong{color:var(--text)}
 .factorbars{margin:4px 0 2px; font-size:11.5px}
 .factorbars .fbrow,.factorbars .frow{
   display:grid; grid-template-columns:118px 1fr 74px; align-items:center; gap:8px;
-  padding:2.5px 0;
+  padding:1.5px 0;
 }
 .factorbars .fblabel,.factorbars .label{color:var(--muted); text-align:right; line-height:1.3}
 .factorbars .fbtrack,.factorbars .track{
@@ -285,13 +287,14 @@ table.selfbin tr.selfrow td,.dtable tr.selfrow td,.selfbin tr.hl td,.dtable tr.h
   border-radius:4px; overflow:hidden;
 }
 .factorbars .fbfill,.factorbars .fill{display:block; height:100%; background:var(--accent)}
+.factorbars .fbtrack .bar{display:block;height:100%;background:var(--accent);margin:0;border:0;border-radius:0}
 .factorbars .fbfill.pos,.factorbars .fill.pos{background:var(--green)}
 .factorbars .fbfill.neg,.factorbars .fill.neg{background:var(--red)}
-.factorbars .fbval,.factorbars .value{
+.factorbars .fbval,.factorbars .fbvalue,.factorbars .value{
   color:var(--text); font-variant-numeric:tabular-nums;
   font-family:ui-monospace,Menlo,Consolas,monospace; font-size:11px;
 }
-.scatter{width:100%; height:auto; display:block; background:var(--panel2); border:1px solid var(--line); border-radius:5px}
+.scatter{width:100%; max-width:470px; margin:0 auto; height:auto; display:block; background:var(--panel2); border:1px solid var(--line); border-radius:5px}
 .scatter text{fill:var(--muted); font-size:9.5px; font-family:ui-monospace,Menlo,Consolas,monospace}
 .scatter .peer{fill:#5b7290; opacity:.75}
 .scatter .self{fill:var(--accent); stroke:#171208; stroke-width:1}
@@ -301,7 +304,7 @@ table.selfbin tr.selfrow td,.dtable tr.selfrow td,.selfbin tr.hl td,.dtable tr.h
 .scatter .selflabel{fill:var(--accent); font-weight:700}
 /* farm */
 .farmgrid{
-  display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin:5px 0 8px;
+  display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin:4px 0 6px;
 }
 .farmgrid .fcell,.farmgrid>div{
   background:var(--panel2); border:1px solid var(--line); border-radius:5px; padding:6px 9px;
@@ -317,11 +320,11 @@ table.selfbin tr.selfrow td,.dtable tr.selfrow td,.selfbin tr.hl td,.dtable tr.h
 .costline b,.costline strong{color:var(--accent)}
 .condbox{
   background:var(--panel2); border:1px solid var(--line); border-left:3px solid var(--accent);
-  border-radius:4px; padding:7px 10px; margin:8px 0; font-size:12px; line-height:1.5; color:var(--muted);
+  border-radius:4px; padding:8px 10px; margin:6px 0; font-size:12px; line-height:1.45; color:var(--muted);
 }
 .condbox b,.condbox strong{color:var(--text)}
-ol.farmsteps{margin:4px 0 2px; padding-left:20px; font-size:12.5px; line-height:1.5}
-ol.farmsteps li{margin:0 0 7px; padding-left:2px}
+ol.farmsteps{margin:4px 0 2px; padding-left:20px; font-size:12.5px; line-height:1.45}
+ol.farmsteps li{margin:4px 0; padding-left:2px}
 ol.farmsteps li::marker{color:var(--accent); font-weight:700}
 .stepmeta{
   display:block; font-size:9.5px; font-weight:700; text-transform:uppercase;
